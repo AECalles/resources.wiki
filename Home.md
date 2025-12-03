@@ -1,3 +1,4 @@
 # Articles
 
 * Context Engineering (no context-rot): https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
+* Master Class (no BS): https://www.youtube.com/watch?v=6qJsw0n0GGw
