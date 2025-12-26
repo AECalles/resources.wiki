@@ -5,3 +5,6 @@
 * MCP Registry (and plugins): https://registry.modelcontextprotocol.io/
 * Write a good CLAUDE.md: https://www.humanlayer.dev/blog/writing-a-good-claude-md
 * Claude Skills Marketplace: https://skillsmp.com/
+* Context Graphs X Article: https://x.com/JayaGup10/status/2003525933534179480
+* Context Layer for Agents X Article: https://x.com/KirkMarple/status/2003944353342149021?s=20
+* Continuous Claude Framework: https://github.com/parcadei/Continuous-Claude (fixes compacting and exponential summaryzing)
